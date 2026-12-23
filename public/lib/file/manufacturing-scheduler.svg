@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <pattern id="minor" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0v60" fill="none" stroke="#ecece8" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="900" fill="#f5f5f2"/>
+  <rect width="1200" height="900" fill="url(#minor)"/>
+
+  <!-- Machine lane frame -->
+  <rect x="120" y="150" width="960" height="600" rx="20" fill="#fbfbf9" stroke="#e2e2dd" stroke-width="1.5"/>
+
+  <!-- Current horizon marker -->
+  <line x1="636" y1="186" x2="636" y2="714" stroke="#15804f" stroke-width="2" stroke-dasharray="6 6"/>
+  <circle cx="636" cy="186" r="5" fill="#15804f"/>
+
+  <!-- Horizontal lane rules -->
+  <g stroke="#eeeeeb" stroke-width="1.5">
+    <line x1="176" y1="276" x2="1024" y2="276"/>
+    <line x1="176" y1="366" x2="1024" y2="366"/>
+    <line x1="176" y1="456" x2="1024" y2="456"/>
+    <line x1="176" y1="546" x2="1024" y2="546"/>
+    <line x1="176" y1="636" x2="1024" y2="636"/>
+  </g>
+
+  <!-- Machine labels (abstract Swiss bars) -->
+  <g fill="#454541">
+    <rect x="176" y="226" width="64" height="8" rx="4"/>
+    <rect x="176" y="316" width="52" height="8" rx="4"/>
+    <rect x="176" y="406" width="74" height="8" rx="4"/>
+    <rect x="176" y="496" width="60" height="8" rx="4"/>
+    <rect x="176" y="586" width="70" height="8" rx="4"/>
+    <rect x="176" y="676" width="48" height="8" rx="4"/>
+  </g>
+
+  <!-- Gantt production blocks -->
+  <!-- Lane 1 -->
+  <rect x="290" y="208" width="190" height="42" rx="8" fill="#1c1c17"/>
+  <rect x="502" y="208" width="210" height="42" rx="8" fill="#15804f"/>
+  <rect x="734" y="208" width="246" height="42" rx="8" fill="#e2e2dd"/>
+
+  <!-- Lane 2 -->
+  <rect x="290" y="298" width="130" height="42" rx="8" fill="#e2e2dd"/>
+  <rect x="444" y="298" width="250" height="42" rx="8" fill="#1c1c17"/>
+  <rect x="716" y="298" width="180" height="42" rx="8" fill="#454541"/>
+
+  <!-- Lane 3 -->
+  <rect x="350" y="388" width="240" height="42" rx="8" fill="#1c1c17"/>
+  <rect x="612" y="388" width="160" height="42" rx="8" fill="#15804f"/>
+  <rect x="794" y="388" width="186" height="42" rx="8" fill="#1c1c17"/>
+
+  <!-- Lane 4 -->
+  <rect x="290" y="478" width="280" height="42" rx="8" fill="#454541"/>
+  <rect x="594" y="478" width="118" height="42" rx="8" fill="#e2e2dd"/>
+  <rect x="734" y="478" width="246" height="42" rx="8" fill="#15804f"/>
+
+  <!-- Lane 5 -->
+  <rect x="320" y="568" width="150" height="42" rx="8" fill="#15804f"/>
+  <rect x="492" y="568" width="260" height="42" rx="8" fill="#1c1c17"/>
+  <rect x="774" y="568" width="160" height="42" rx="8" fill="#e2e2dd"/>
+
+  <!-- Lane 6 -->
+  <rect x="290" y="658" width="220" height="42" rx="8" fill="#e2e2dd"/>
+  <rect x="534" y="658" width="240" height="42" rx="8" fill="#454541"/>
+  <rect x="798" y="658" width="182" height="42" rx="8" fill="#1c1c17"/>
+</svg>

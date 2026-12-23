@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <rect width="1200" height="900" fill="#f5f5f2"/>
+
+  <!-- Main matrix card -->
+  <rect x="140" y="130" width="920" height="640" rx="20" fill="#fbfbf9" stroke="#e2e2dd" stroke-width="1.5"/>
+
+  <!-- Top baseline rule -->
+  <line x1="200" y1="220" x2="1000" y2="220" stroke="#e2e2dd" stroke-width="1.5"/>
+  <rect x="200" y="176" width="140" height="10" rx="5" fill="#1c1c17"/>
+  <rect x="860" y="176" width="140" height="10" rx="5" fill="#15804f"/>
+
+  <!-- Left benchmark bars -->
+  <g>
+    <rect x="200" y="276" width="110" height="8" rx="4" fill="#696966"/>
+    <rect x="200" y="302" width="460" height="22" rx="6" fill="#eeeeeb"/>
+    <rect x="200" y="302" width="422" height="22" rx="6" fill="#1c1c17"/>
+
+    <rect x="200" y="362" width="142" height="8" rx="4" fill="#696966"/>
+    <rect x="200" y="388" width="460" height="22" rx="6" fill="#eeeeeb"/>
+    <rect x="200" y="388" width="388" height="22" rx="6" fill="#15804f"/>
+
+    <rect x="200" y="448" width="96" height="8" rx="4" fill="#696966"/>
+    <rect x="200" y="474" width="460" height="22" rx="6" fill="#eeeeeb"/>
+    <rect x="200" y="474" width="405" height="22" rx="6" fill="#454541"/>
+
+    <rect x="200" y="534" width="128" height="8" rx="4" fill="#696966"/>
+    <rect x="200" y="560" width="460" height="22" rx="6" fill="#eeeeeb"/>
+    <rect x="200" y="560" width="330" height="22" rx="6" fill="#848482"/>
+
+    <rect x="200" y="620" width="118" height="8" rx="4" fill="#696966"/>
+    <rect x="200" y="646" width="460" height="22" rx="6" fill="#eeeeeb"/>
+    <rect x="200" y="646" width="444" height="22" rx="6" fill="#15804f"/>
+  </g>
+
+  <!-- Right precision evaluation matrix -->
+  <g transform="translate(724 276)">
+    <!-- Row 1 -->
+    <rect x="0" y="0" width="42" height="42" rx="8" fill="#15804f"/>
+    <rect x="54" y="0" width="42" height="42" rx="8" fill="#1c1c17"/>
+    <rect x="108" y="0" width="42" height="42" rx="8" fill="#15804f"/>
+    <rect x="162" y="0" width="42" height="42" rx="8" fill="#15804f"/>
+    <rect x="216" y="0" width="42" height="42" rx="8" fill="#e2e2dd"/>
+    <!-- Row 2 -->
+    <rect x="0" y="56" width="42" height="42" rx="8" fill="#1c1c17"/>
+    <rect x="54" y="56" width="42" height="42" rx="8" fill="#15804f"/>
+    <rect x="108" y="56" width="42" height="42" rx="8" fill="#15804f"/>
+    <rect x="162" y="56" width="42" height="42" rx="8" fill="#d5d5d0"/>
+    <rect x="216" y="56" width="42" height="42" rx="8" fill="#15804f"/>
+    <!-- Row 3 -->
+    <rect x="0" y="112" width="42" height="42" rx="8" fill="#15804f"/>
+    <rect x="54" y="112" width="42" height="42" rx="8" fill="#15804f"/>
+    <rect x="108" y="112" width="42" height="42" rx="8" fill="#1c1c17"/>
+    <rect x="162" y="112" width="42" height="42" rx="8" fill="#15804f"/>
+    <rect x="216" y="112" width="42" height="42" rx="8" fill="#15804f"/>
+    <!-- Row 4 -->
+    <rect x="0" y="168" width="42" height="42" rx="8" fill="#15804f"/>
+    <rect x="54" y="168" width="42" height="42" rx="8" fill="#e2e2dd"/>
+    <rect x="108" y="168" width="42" height="42" rx="8" fill="#15804f"/>
+    <rect x="162" y="168" width="42" height="42" rx="8" fill="#1c1c17"/>
+    <rect x="216" y="168" width="42" height="42" rx="8" fill="#15804f"/>
+    <!-- Row 5 -->
+    <rect x="0" y="224" width="42" height="42" rx="8" fill="#1c1c17"/>
+    <rect x="54" y="224" width="42" height="42" rx="8" fill="#15804f"/>
+    <rect x="108" y="224" width="42" height="42" rx="8" fill="#15804f"/>
+    <rect x="162" y="224" width="42" height="42" rx="8" fill="#15804f"/>
+    <rect x="216" y="224" width="42" height="42" rx="8" fill="#1c1c17"/>
+    <!-- Row 6 -->
+    <rect x="0" y="280" width="42" height="42" rx="8" fill="#15804f"/>
+    <rect x="54" y="280" width="42" height="42" rx="8" fill="#15804f"/>
+    <rect x="108" y="280" width="42" height="42" rx="8" fill="#d5d5d0"/>
+    <rect x="162" y="280" width="42" height="42" rx="8" fill="#15804f"/>
+    <rect x="216" y="280" width="42" height="42" rx="8" fill="#15804f"/>
+    <!-- Row 7 -->
+    <rect x="0" y="336" width="42" height="42" rx="8" fill="#15804f"/>
+    <rect x="54" y="336" width="42" height="42" rx="8" fill="#1c1c17"/>
+    <rect x="108" y="336" width="42" height="42" rx="8" fill="#15804f"/>
+    <rect x="162" y="336" width="42" height="42" rx="8" fill="#15804f"/>
+    <rect x="216" y="336" width="42" height="42" rx="8" fill="#15804f"/>
+  </g>
+</svg>
